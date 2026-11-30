@@ -21,7 +21,7 @@ function App() {
     <div>
       <Button variant="primary" className="mx-2 my-2 py-1 px-3" style={{ width: 100 }} onClick={handleLike}>Like {like}</Button>
       <Button variant="danger" className="mx-2 py-1 px-3" style={{ width: 100 }} onClick={handleDislike}>Dislike {dislike}</Button>
-      <div>
+      <div className="progress-bar">
         <div className="like-bar" style={{ width: `${likePercentage}%` }}></div>
         <div className="dislike-bar" style={{ width: `${dislikePercentage}%` }}></div>
       </div>
